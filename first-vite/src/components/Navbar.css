@@ -1,0 +1,17 @@
+nav, ul{
+    display:flex;
+    
+}
+
+nav{
+    background-color: #b89393;
+    padding: 10px;
+}
+
+li{
+    list-style-type: none;
+    
+}
+ul{
+    gap:25px;
+}
